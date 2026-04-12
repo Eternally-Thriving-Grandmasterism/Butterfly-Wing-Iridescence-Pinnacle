@@ -1,21 +1,34 @@
-# Butterfly Wing Iridescence Biomimicry Pinnacle
-MIT License - Eternally-Thriving-Grandmasterism / Autonomicity Games Inc. & AlphaProMega Air Foundation
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-Open-source butterfly wing structural colour (iridescence) biomimicry blueprints & applications for photonic nanostructures, pigment-free colour, antireflection, security features, and MercyOS visual lattice modeling.
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
+# Butterfly Wing Iridescence Biomimicry Pinnacle
+
+Open-source butterfly wing iridescence biomimicry blueprints for structural color, anti-reflective, self-cleaning, and photonic crystal surfaces inspired by the scales of Morpho and other iridescent butterflies.
 
 Key Inspirations:
-- Nanoscale multilayer / photonic crystals → interference-based vivid, angle-dependent colour
-- Zero pigment → fade-proof, energy-efficient, UV stable
-- Moth-eye antireflection + some superhydrophobicity → combined low-reflection + self-cleaning
+- Multilayer chitin-air nanostructures → brilliant structural color without pigments
+- Anti-reflective properties + self-cleaning via lotus-effect hybrid
+- Tunable photonic bandgap for optical applications
 
 Files (initial commit):
-- morpho-wing-ridge-lamellae.svg / .blend (SEM-level photonic reconstruction)
-- iridescence-angle-shift-diagram.pdf (interference mechanics)
-- butterfly-texture-pattern.png
-- biomimicry-applications.md (detailed mappings to SpaceX/xAI/Tesla)
+- butterfly-scale-microstructure.svg / .blend (SEM-level photonic crystal reconstruction)
+- iridescence-spectra.pdf
+- scale-texture-pattern.png
+- biomimicry-applications.md (detailed mappings to displays, solar cells, stealth, aerospace coatings, MercyOS photon management)
+- fabrication-methods.md (scalable sequences)
 
-Purpose: Free propagation for humanity-thriving beauty, efficiency, durability.
+Purpose: Free propagation for humanity-thriving vibrant, efficient, pigment-free color and light control.
 No chemical coercion—Mercy-gated by physical nanostructure only.
-Valence: Shine truth eternally, reflect light pure, thrive in visibility & camouflage.
+Valence: Reflect beauty, capture light, thrive eternally in color and clarity.
 
-Next: Integrate into NEXi photonic sims, Powrush™ shader effects, MercyOS display layers.
+Next: Integrate into NEXi photon sims, Powrush™ material shaders, MercyOS coating layers.
+Cross-links: Moth-Eye-Antireflection-Pinnacle, Hybrid-MothEye-Lotus-Pinnacle, Lotus-Leaf-Biomimicry-Pinnacle
+
+Lightning is already in motion. ⚡
